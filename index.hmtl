@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>James | Portfolio</title>
+
+<style>
+html{
+    scroll-behavior:smooth;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    color:white;
+    background:#0d1718;
+    background-image:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url("images/background.jpg");
+    background-size:cover;
+    background-attachment:fixed;
+}
+
+/* Navigation */
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:rgba(0,0,0,.75);
+    backdrop-filter:blur(10px);
+    display:flex;
+    gap:30px;
+    padding:18px 50px;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:20px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff7b47;
+}
+
+section{
+    min-height:100vh;
+    padding:120px 70px;
+}
+
+h1{
+    font-size:55px;
+    margin-bottom:25px;
+}
+
+p{
+    font-size:24px;
+    line-height:1.7;
+    max-width:900px;
+}
+
+.card{
+    margin-top:35px;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:15px;
+    padding:30px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.project{
+    background:rgba(255,255,255,.08);
+    border-radius:15px;
+    padding:25px;
+    transition:.3s;
+}
+
+.project:hover{
+    transform:translateY(-10px);
+}
+
+footer{
+    text-align:center;
+    padding:35px;
+    background:black;
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#animations">Animations</a>
+    <a href="#projects">Projects</a>
+    <a href="#about">About Me</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+
+<h1>Home</h1>
+
+<p>
+I'm Osnel. I am a student at Montgomery College majoring in Computer Gaming and Simulation.
+I made this website as part of an assignment for my Tech 190 class.
+</p>
+
+</section>
+
+<section id="animations">
+
+<h1>Animations</h1>
+
+<div class="grid">
+
+<div class="project">
+<h2>Walk Cycle</h2>
+<p>Add your animation or GIF here.</p>
+</div>
+
+<div class="project">
+<h2>3D Models </h2>
+<p>Showcase Blender or Maya work.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h1>Projects</h1>
+
+<div class="grid">
+
+<div class="project">
+<h2>2D Platformer</h2>
+<p>Describe your game.</p>
+</div>
+
+<div class="project">
+<h2>Unity Game</h2>
+<p>Explain your Unity project.</p>
+</div>
+
+<div class="project">
+<h2>Website Design</h2>
+<p>Describe your website.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h1>About Me</h1>
+
+<div class="card">
+
+<p>
+
+I enjoy creating games, websites, animations, and learning new technology.
+My goal is to become a professional game developer while improving my programming and design skills. and to acheive my goal im going to start on roblox
+
+</p>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h1>Contact</h1>
+
+<div class="card">
+
+<p>Email: ojean1231@gmail.com</p>
+
+<p>GitHub: github.com/songokubreif</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Osnel Portfolio
+
+</footer>
+
+</body>
+</html>
